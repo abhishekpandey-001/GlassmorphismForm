@@ -30,7 +30,7 @@ body {
     width: clamp(280px, 60vw, 400px);
     background-color: rgba(255, 255, 255, 0.09);
     border-radius: 30px;
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(70px);
     display: flex;
     align-items: center;
     flex-direction: column;
@@ -60,6 +60,7 @@ h1 {
     outline: none;
     box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
     align-self: flex-start;
+
 }
 
 form {
@@ -87,7 +88,8 @@ form {
     cursor: pointer;
     margin-bottom: 100px;
     margin-left: 30px;
-    padding: 0.3rem 1rem;;
+    padding: 0.3rem 1rem;
+    ;
 }
 
 form>label {
@@ -95,4 +97,11 @@ form>label {
     font-weight: 500;
     font-size: clamp(14px, 2vw, 18px);
     margin-left: 30px;
+}
+
+input::placeholder {
+    color: black;
+    /* Change this to your desired color */
+    opacity: 0.7;
+    /* Optional: ensures it's fully visible */
 }
